@@ -1,0 +1,8 @@
+name: Blockify
+version: '${project.version}'
+main: com.flubel.blockify.Blockify
+api-version: '1.13'
+commands:
+  blockify:
+    description: Main command for Blockify
+    permission: blockify.admin

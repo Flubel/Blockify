@@ -1,0 +1,30 @@
+# Block limits per chunk
+limits:
+  TNT: 15
+  CHEST: 20
+  HOPPER: 10
+  DISPENSER: 20
+  DROPPER: 20
+  OBSERVER: 30
+  PISTON: 30
+  STICKY_PISTON: 20
+  REDSTONE_BLOCK: 30
+  REDSTONE_TORCH: 30
+  REPEATER: 30
+  COMPARATOR: 30
+  LAVA: 5
+  WATER: 5
+  BEACON: 10
+
+# Names are Case-Sensitive, Wrong name will lead to plugin not track that block.
+# https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+
+
+# Entity limits per chunk
+entity-limits:
+  ARMOR_STAND: 20
+  ITEM_FRAME: 30
+  MINECART: 10
+
+# Names are Case-Sensitive, Wrong name will lead to plugin not track that entity.
+# https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
